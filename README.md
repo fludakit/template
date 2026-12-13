@@ -270,6 +270,19 @@ Plus all sibling FluDa modules (`fluda-sql-init-*`, `fluda-jdbc-*`, `fluda-tx-*`
 - [fludakit/examples](https://github.com/fludakit/examples) — Runnable example applications.
 - [fludakit/fludakit.github.io](https://github.com/fludakit/fludakit.github.io) — Reference documentation site.
 
+## Documentation
+
+The template includes a MkDocs site configured in [`mkdocs.yml`](mkdocs.yml) with Markdown sources under [`docs/`](docs/). On push to `main`, the [`docs.yml`](.github/workflows/docs.yml) workflow builds the site and deploys it to the `gh-pages` branch (GitHub Pages) via `mkdocs gh-deploy`.
+
+To preview locally:
+
+```bash
+python -m pip install -r docs/requirements.txt
+python -m mkdocs serve
+```
+
+Remember to replace `feature` with your module name in `mkdocs.yml` (`site_url`, `repo_url`, `repo_name`) and in the docs content, just like the other placeholders in the project.
+
 ## License
 
 Apache License, Version 2.0. See [LICENSE](LICENSE).
